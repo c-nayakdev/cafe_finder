@@ -1,6 +1,6 @@
-// Offline cache for the installed app. build/build.py stamps 772f75acc8 on
+// Offline cache for the installed app. build/build.py stamps 7d8624c05a on
 // every build, so a new deploy replaces the old cache automatically.
-const CACHE = "cafe-finder-772f75acc8";
+const CACHE = "cafe-finder-7d8624c05a";
 const CORE = ["./", "index.html", "data/places.js", "data/basemap.js", "manifest.webmanifest", "install.html", "icons/icon-192.png", "icons/icon.svg"];
 
 self.addEventListener("install", (e) => {
