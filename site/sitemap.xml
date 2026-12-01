@@ -174,13 +174,14 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-andheri-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-andheri-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-andheri-west.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-bandra.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-bandra.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-bandra.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-bandra.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/juice-in-bandra.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-bandra-east.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-bandra-east.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-bandra-kurla-complex.html</loc></url>
@@ -191,12 +192,15 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger-in-bandra-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-bandra-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-bandra-west.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/juice-in-bandra-west.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-bandra-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-belapur-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-belapur-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger-in-belapur-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-belapur-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-belapur-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-bhandup.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-bhandup.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-bhayander-east.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-borivali.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-borivali.html</loc></url>
@@ -278,9 +282,9 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-jogeshwari.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/bakery-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/cake-in-jogeshwari.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/jain-food-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger-in-jogeshwari.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-jogeshwari.html</loc></url>
@@ -374,19 +378,19 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-malad.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chicken-in-malad.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger-in-malad.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-malad.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/ice-cream-in-malad.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-malad.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-malad.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-malad-east.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/cake-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/bakery-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese-in-malad-west.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/ice-cream-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chicken-in-malad-west.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/sandwich-in-malad-west.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/vegetarian-in-malad-to-dahisar.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza-in-malad-to-dahisar.html</loc></url>
@@ -535,8 +539,8 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pizza.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/indian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/cake.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/bakery.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/coffee-shop.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/bakery.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/burger.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/ice-cream.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chinese.html</loc></url>
@@ -547,20 +551,20 @@
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/italian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/tea.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/mexican.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/asian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/juice.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/seafood.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/asian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/dessert.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/north-indian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/kebab.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/north-indian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/pasta.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/american.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/south-indian.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/japanese.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/lebanese.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/mughlai.html</loc></url>
-  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/italian-pizza.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/thai.html</loc></url>
+  <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/italian-pizza.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/barbecue.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/chaat.html</loc></url>
   <url><loc>https://nyayaai-dev.github.io/cafe_finder/food/bubble-tea.html</loc></url>
